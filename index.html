@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Siddaraju · Software developer</title>
+<meta name="description" content="Siddaraju, software developer in Bangalore.">
+<style>
+  :root {
+    --page: #ededed; --card: #fff; --text: #111; --muted: #5f5f5f;
+    --line: #dedede; --accent: #2e7355; --on-accent: #fff; --soft: #dcf0e7;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --page: #000; --card: #171717; --text: #fff; --muted: #a6a6a6;
+      --line: #303030; --accent: #52c795; --on-accent: #04241a; --soft: #1f4637;
+    }
+  }
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    background: var(--page); color: var(--text);
+    font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    padding: 48px 16px;
+  }
+  main { max-width: 640px; margin: 0 auto; display: grid; gap: 14px; }
+  section { background: var(--card); border-radius: 18px; padding: 24px; }
+  h1 { font-size: 2rem; line-height: 1.2; }
+  h2 { font-size: 1.05rem; margin-bottom: 12px; }
+  ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+  li { background: var(--soft); border-radius: 999px; padding: 6px 14px; }
+  a.button {
+    display: inline-block; border: 1px solid var(--line); border-radius: 999px;
+    padding: 8px 18px; color: var(--accent); text-decoration: none; font-weight: 600;
+  }
+  a.button:hover { background: var(--soft); }
+  footer { color: var(--muted); font-size: .85rem; text-align: center; }
+</style>
+</head>
+<body>
+<main>
+  <section style="background:var(--accent);color:var(--on-accent)">
+    <h1>Siddaraju</h1>
+    <p>Software developer · Bangalore, India</p>
+  </section>
+  <section>
+    <h2>About</h2>
+    <p>I build software with C#/.NET, JavaScript and Flutter.</p>
+  </section>
+  <section>
+    <h2>Skills</h2>
+    <ul>
+      <li>C#</li>
+      <li>.NET</li>
+      <li>JavaScript</li>
+      <li>Flutter</li>
+      <li>Dart</li>
+    </ul>
+  </section>
+  <section>
+    <h2>Find me</h2>
+    <a class="button" href="https://github.com/sid-sam">GitHub profile</a>
+  </section>
+  <footer>© 2026 Siddaraju</footer>
+</main>
+</body>
+</html>
